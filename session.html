@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f8f7f2">
+  <meta name="description" content="Rancang sesi belajar singkat dengan tujuan, fokus, latihan ingatan, dan refleksi.">
+  <title>Sesi belajar | BelajarPas</title>
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/landing.css"><link rel="stylesheet" href="css/session.css">
+</head>
+<body>
+  <header class="site-header nav-bar"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>belajar<span class="brand-accent">pas</span></span></a><a class="header-link" href="pilih-kuis.html">Aktivitas belajar</a></header>
+  <main class="session-page">
+    <section class="session-intro"><p class="eyebrow">SESI BELAJAR TERARAH</p><h1>Belajar satu hal, <span>selangkah demi selangkah.</span></h1><p>Atur tujuan, fokus pada satu bagian, lalu uji ingatanmu sebelum menutup sesi.</p></section>
+    <section class="session-setup" aria-labelledby="setup-title">
+      <div class="setup-copy"><p class="session-kicker">MULAI DARI YANG JELAS</p><h2 id="setup-title">Apa yang ingin kamu kuasai?</h2><p>Tulis topik dan hasil kecil yang bisa kamu cek di akhir sesi.</p></div>
+      <div class="setup-fields"><label>Topik belajar<input id="session-topic" maxlength="90" placeholder="Contoh: fotosintesis"></label><label>Tujuan sesi<input id="session-goal" maxlength="140" placeholder="Contoh: jelaskan tiga tahap utamanya"></label>
+        <fieldset><legend>Lama sesi</legend><div class="duration-options"><label><input type="radio" name="duration" value="15"><span>15 menit</span></label><label><input type="radio" name="duration" value="30" checked><span>30 menit</span></label><label><input type="radio" name="duration" value="45"><span>45 menit</span></label></div></fieldset>
+      </div>
+    </section>
+    <section class="session-work" aria-labelledby="plan-title">
+      <div class="session-clock"><div class="clock-top"><span class="session-kicker">SESI BERJALAN</span><span id="session-state" class="clock-state">Belum dimulai</span></div><p class="clock-topic" id="clock-topic">Pilih tujuan untuk mulai</p><div class="clock-time" id="clock-time" aria-live="off">30:00</div><p class="clock-stage" id="clock-stage">Siapkan tujuan belajarmu</p><div class="clock-progress" role="progressbar" aria-label="Kemajuan sesi" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="clock-progress"></span></div><div class="clock-actions"><button class="button button-primary" id="session-toggle" type="button">Mulai sesi</button><button class="button button-ghost" id="session-reset" type="button">Atur ulang</button></div><p class="clock-note" id="clock-note" aria-live="polite">Timer berjalan di halaman ini. Kamu bisa jeda kapan saja.</p></div>
+      <div class="session-plan"><div class="plan-heading"><p class="session-kicker">ALUR SESI</p><h2 id="plan-title">Empat langkah kecil</h2><p id="plan-summary">Waktu tiap langkah menyesuaikan durasi yang kamu pilih.</p></div><ol id="session-steps" class="session-steps"></ol></div>
+    </section>
+    <section class="session-reflection" aria-labelledby="reflection-title">
+      <div class="reflection-heading"><p class="session-kicker">SEBELUM SELESAI</p><h2 id="reflection-title">Catat hasil belajarmu</h2><p>Tulis hal yang sudah dipahami atau ingin diulang. Catatan bisa dicentang, diedit, dan dihapus.</p></div>
+      <form class="reflection-form" id="reflection-form">
+        <label class="visually-hidden" for="reflection-input">Catatan belajar</label>
+        <div class="reflection-entry"><input id="reflection-input" maxlength="180" placeholder="Contoh: bisa menjelaskan tiga tahap fotosintesis" autocomplete="off" required><label class="visually-hidden" for="reflection-kind">Jenis catatan</label><select id="reflection-kind"><option value="understood">Sudah kupahami</option><option value="review">Perlu kuulang</option></select><button class="button button-primary" type="submit">Tambah catatan</button></div>
+        <p id="reflection-status" class="reflection-status" aria-live="polite">Catatan tersimpan otomatis di perangkat ini.</p>
+      </form>
+      <div class="reflection-list-heading"><h3>Catatan sesi</h3><span id="reflection-count">0 catatan</span></div>
+      <ul class="reflection-list" id="reflection-list" aria-label="Daftar catatan hasil belajar"></ul>
+      <p class="reflection-empty" id="reflection-empty">Belum ada catatan. Tambahkan satu hal yang sudah kamu pahami atau ingin kamu ulang.</p>
+      <dialog class="reflection-dialog" id="reflection-dialog" aria-labelledby="reflection-edit-title"><form id="reflection-edit-form" method="dialog"><h3 id="reflection-edit-title">Ubah catatan</h3><label for="reflection-edit-input">Isi catatan</label><input id="reflection-edit-input" name="text" maxlength="180" required><div class="reflection-dialog-actions"><button class="button button-ghost" id="reflection-cancel" type="button">Batal</button><button class="button button-primary" type="submit">Simpan perubahan</button></div></form></dialog>
+    </section>
+    <nav class="session-next" aria-label="Aktivitas berikutnya"><span>Ingin menguji pemahaman?</span><a href="games.html">Coba mini games</a><a href="materi.html">Buka panduan belajar</a></nav>
+  </main>
+  <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>belajar<span class="brand-accent">pas</span></span></a><p>Langkah kecil yang bisa diulang.</p></footer>
+  <script src="js/shared.js"></script><script src="js/session.js"></script>
+</body>
+</html>

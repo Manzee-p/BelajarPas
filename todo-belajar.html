@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f8f7f2">
+  <meta name="description" content="Rencanakan tugas belajar, tentukan prioritas, dan ikuti progresmu.">
+  <title>Todo belajar | BelajarPas</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/landing.css">
+  <link rel="stylesheet" href="css/todo-belajar.css">
+</head>
+<body>
+  <svg class="todo-icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="todo-icon-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></symbol><symbol id="todo-icon-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol><symbol id="todo-icon-hourglass" viewBox="0 0 24 24"><path d="M6 3h12M6 21h12M7 3c0 5 5 5 5 9s-5 4-5 9m10-18c0 5-5 5-5 9s5 4 5 9"/></symbol><symbol id="todo-icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol><symbol id="todo-icon-flame" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-4-3-6-4-10-2 2-2 4-2 5-2-2-3-4-3-7-4 4-6 8-6 12a8 8 0 0 0 8 7Zm0-3a3 3 0 0 1-3-3c0-1 1-3 2-4 0 2 3 2 3 5a2 2 0 0 1-2 2Z"/></symbol><symbol id="todo-icon-alert" viewBox="0 0 24 24"><path d="m12 3 10 18H2L12 3Z"/><path d="M12 9v5m0 3h.01"/></symbol><symbol id="todo-icon-pencil" viewBox="0 0 24 24"><path d="m4 16.5 11-11a2.8 2.8 0 0 1 4 4l-11 11L3 22l1-5.5Z"/><path d="m13.5 6.5 4 4"/></symbol><symbol id="todo-icon-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22V5.5Z"/><path d="M4 6v16m4-15h8m-8 4h7"/></symbol><symbol id="todo-icon-repeat" viewBox="0 0 24 24"><path d="m17 2 4 4-4 4m4-4H7a4 4 0 0 0-4 4m4 12-4-4 4-4m-4 4h14a4 4 0 0 0 4-4"/></symbol><symbol id="todo-icon-tools" viewBox="0 0 24 24"><path d="m14 7 3-3a5 5 0 0 0-6 6L4 17a2 2 0 1 0 3 3l7-7a5 5 0 0 0 6-6l-3 3-3-3Z"/></symbol><symbol id="todo-icon-leaf" viewBox="0 0 24 24"><path d="M20 4c-8 0-14 3-14 10a6 6 0 0 0 6 6c7 0 10-6 8-16ZM4 21c2-5 6-8 11-11"/></symbol><symbol id="todo-icon-pin" viewBox="0 0 24 24"><path d="m16 3 5 5-4 1-4 5-2-2-5 4-2-2 4-5 5-4 1-4Zm-8 13-5 5"/></symbol><symbol id="todo-icon-bolt" viewBox="0 0 24 24"><path d="m13 2-9 12h7l-1 8 10-13h-7l1-7Z"/></symbol><symbol id="todo-icon-chart" viewBox="0 0 24 24"><path d="M3 3v18h18M8 16v-5m5 5V6m5 10v-8"/></symbol><symbol id="todo-icon-save" viewBox="0 0 24 24"><path d="M4 3h14l3 3v15H3V4a1 1 0 0 1 1-1Z"/><path d="M7 3v6h10V3m-9 18v-7h8v7"/></symbol><symbol id="todo-icon-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></symbol><symbol id="todo-icon-upload" viewBox="0 0 24 24"><path d="M12 16V4m-5 5 5-5 5 5M4 20h16"/></symbol><symbol id="todo-icon-books" viewBox="0 0 24 24"><path d="M4 4h5v16H4zM11 3h5v17h-5zM18 6h3v14h-3z"/><path d="M5.5 7h2m5-1h2m5 4h1"/></symbol><symbol id="todo-icon-broom" viewBox="0 0 24 24"><path d="m14 4 6 6M4 20l5-1 11-11-4-4L5 15l-1 5Zm6-3 3 3m-6-1 2 2"/></symbol><symbol id="todo-icon-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol><symbol id="todo-icon-notes" viewBox="0 0 24 24"><path d="M6 3h14v18H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M8 7h8m-8 4h8m-8 4h6"/></symbol><symbol id="todo-icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="todo-icon-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15 9-2 5-5 2 2-5 5-2Z"/></symbol><symbol id="todo-icon-tag" viewBox="0 0 24 24"><path d="M20 13 11 22l-9-9V2h11l9 9a2 2 0 0 1-2 2Z"/><circle cx="7" cy="7" r="1"/></symbol><symbol id="todo-icon-trash" viewBox="0 0 24 24"><path d="M4 7h16m-10 4v7m4-7v7M6 7l1 14h10l1-14M9 7V4h6v3"/></symbol><symbol id="todo-icon-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></symbol></svg>
+  <header class="site-header nav-bar"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>belajar<span class="brand-accent">pas</span></span></a><a class="header-link" href="pilih-kuis.html">Aktivitas belajar</a></header>
+  <main class="todo-page">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="hero-kicker"><svg class="todo-icon icon-calendar" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#todo-icon-calendar"/></svg> <span id="today-label"></span></p>
+        <h1><span id="greeting">Halo</span>, ayo belajar<em>.</em></h1>
+        <p id="motivation">Tuangkan yang perlu dipelajari, lalu kerjakan satu per satu.</p>
+        <div class="next-card">
+          <span class="next-icon" aria-hidden="true"><svg class="todo-icon icon-target" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#todo-icon-target"/></svg></span>
+          <div><small>LANGKAH BERIKUTNYA</small><strong id="next-title">Tambahkan tugas pertamamu</strong></div>
+          <a class="btn light" id="next-focus" href="session.html" hidden>▶ Fokus</a>
+        </div>
+      </div>
+      <div class="ring" role="progressbar" aria-label="Progres tugas belajar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50"/><circle class="ring-fill" id="ring-fill" cx="60" cy="60" r="50"/></svg>
+        <div><strong id="ring-pct">0%</strong><span id="progress-label">0 dari 0 tugas</span></div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Ringkasan">
+      <article class="stat s1"><span aria-hidden="true"><svg class="todo-icon icon-hourglass" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#todo-icon-hourglass"/></svg></span><div><strong id="remaining-time">0 mnt</strong><small>perkiraan tersisa</small></div></article>
+      <article class="stat s2"><span aria-hidden="true"><svg class="todo-icon icon-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#todo-icon-check"/></svg></span><div><strong id="done-count">0</strong><small>selesai hari ini</small></div></article>
+      <article class="stat s3"><span aria-hidden="true"><svg class="todo-icon icon-flame" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#todo-icon-flame"/></svg></span><div><strong id="streak">0 hari</strong><small>beruntun belajar</small></div></article>
+      <article class="stat s4"><span aria-hidden="true"><svg class="todo-icon icon-alert" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#todo-icon-alert"/></svg></span><div><strong id="overdue-count">0</strong><small>terlewat target</small></div></article>
+    </section>
+
+    <div class="layout">
+      <aside class="side">
+        <section class="card" id="compose" aria-labelledby="compose-title">
+          <h2 id="compose-title"><svg class="todo-icon icon-pencil" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#todo-icon-pencil"/></svg> Tugas baru</h2>
+          <form id="task-form">
+            <label class="field">Nama tugas<input id="task-title" name="title" maxlength="100" placeholder="Contoh: pahami hukum Newton" required autocomplete="off"></label>
+            <label class="field">Topik<input id="task-subject" name="subject" maxlength="48" placeholder="Fisika, sejarah..." list="subject-options" autocomplete="off"></label>
+            <datalist id="subject-options"></datalist>
+            <div class="grid-2">
+              <label class="field">Jenis belajar<select name="kind" id="task-kind"><option value="Materi"> Pelajari materi</option><option value="Latihan"> Latihan</option><option value="Ulang"> Ulang kaji</option><option value="Proyek"> Proyek</option></select></label>
+              <label class="field">Perkiraan waktu<select name="minutes"><option value="15">15 menit</option><option value="25" selected>25 menit</option><option value="40">40 menit</option><option value="60">1 jam</option></select></label>
+            </div>
+            <fieldset class="priority-pick"><legend>Prioritas</legend>
+              <label><input type="radio" name="priority" value="low"><span><svg class="todo-icon icon-leaf" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#todo-icon-leaf"/></svg> Santai</span></label>
+              <label><input type="radio" name="priority" value="normal" checked><span><svg class="todo-icon icon-pin" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#todo-icon-pin"/></svg> Biasa</span></label>
+              <label><input type="radio" name="priority" value="high"><span><svg class="todo-icon icon-flame" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#todo-icon-flame"/></svg> Penting</span></label>
+            </fieldset>
+            <label class="field">Target tanggal<input id="task-date" name="date" type="date"></label>
+            <div class="chips"><button type="button" data-days="0">Hari ini</button><button type="button" data-days="1">Besok</button><button type="button" data-days="7">Minggu depan</button></div>
+            <label class="field">Langkah kecil <i>(opsional, satu per baris)</i><textarea name="steps" rows="3" maxlength="600" placeholder="Baca rangkuman&#10;Coba 3 soal"></textarea></label>
+            <button class="btn primary" type="submit">＋ Tambah ke daftar</button>
+            <p class="note" id="form-note" aria-live="polite">Daftar tersimpan otomatis di perangkat ini.</p>
+          </form>
+          <p class="mini-title"><svg class="todo-icon icon-bolt" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#todo-icon-bolt"/></svg> Tambah cepat</p>
+          <div class="chips"><button type="button" data-template="Baca satu subbab" data-kind="Materi">Baca subbab</button><button type="button" data-template="Kerjakan 5 soal latihan" data-kind="Latihan">Latihan 5 soal</button><button type="button" data-template="Ulang catatan kemarin" data-kind="Ulang">Ulang catatan</button></div>
+        </section>
+        <section class="card" aria-labelledby="week-title">
+          <h2 id="week-title"><svg class="todo-icon icon-chart" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#todo-icon-chart"/></svg> 7 hari terakhir</h2>
+          <ol class="week" id="week"></ol>
+        </section>
+        <section class="card" aria-labelledby="backup-title">
+          <h2 id="backup-title"><svg class="todo-icon icon-save" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#todo-icon-save"/></svg> Cadangan</h2>
+          <p class="note">Simpan daftar sebagai file, atau pindahkan ke perangkat lain.</p>
+          <div class="grid-2"><button class="btn" type="button" id="export"><svg class="todo-icon icon-download" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#todo-icon-download"/></svg> Ekspor</button><button class="btn" type="button" id="import"><svg class="todo-icon icon-upload" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#todo-icon-upload"/></svg> Impor</button></div>
+          <input type="file" id="import-file" accept=".json,application/json" hidden>
+        </section>
+      </aside>
+
+      <section class="card list-panel" aria-labelledby="list-title">
+        <div class="list-head"><h2 id="list-title"><svg class="todo-icon icon-books" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#todo-icon-books"/></svg> Tugas belajar</h2><button class="btn small" type="button" id="clear-done"><svg class="todo-icon icon-broom" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#todo-icon-broom"/></svg> Hapus yang selesai</button></div>
+        <div class="tools">
+          <input id="task-search" type="search" placeholder="Cari tugas atau topik  ( / )" aria-label="Cari tugas atau topik">
+          <select id="task-sort" aria-label="Urutkan tugas"><option value="priority">Urutkan: prioritas</option><option value="date">Urutkan: tanggal</option><option value="time">Urutkan: waktu terpendek</option><option value="newest">Urutkan: terbaru</option></select>
+        </div>
+        <div class="filters" role="group" aria-label="Filter tugas"><button type="button" data-filter="all" aria-pressed="true">Semua <span id="count-all">0</span></button><button type="button" data-filter="today" aria-pressed="false">Hari ini <span id="count-today">0</span></button><button type="button" data-filter="late" aria-pressed="false">Terlewat <span id="count-late">0</span></button><button type="button" data-filter="open" aria-pressed="false">Belum selesai <span id="count-open">0</span></button><button type="button" data-filter="done" aria-pressed="false">Selesai <span id="count-done">0</span></button></div>
+        <p class="note" id="list-message" aria-live="polite"></p>
+        <ul class="task-list" id="task-list"></ul>
+        <div class="empty" id="empty-state" hidden><span aria-hidden="true"><svg class="todo-icon icon-notes" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#todo-icon-notes"/></svg></span><h3></h3><p>Tambahkan satu langkah belajar kecil. Kamu bisa mengubah rencana kapan saja.</p><button class="btn primary" type="button" id="empty-add">Tulis tugas</button></div>
+      </section>
+    </div>
+
+    <nav class="todo-next" aria-label="Langkah berikutnya"><a href="session.html"><svg class="todo-icon icon-clock" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#todo-icon-clock"/></svg> <b>Atur sesi fokus</b><small>Siap fokus dalam satu sesi?</small></a><a href="materi.html"><svg class="todo-icon icon-compass" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#todo-icon-compass"/></svg> <b>Buka panduan belajar</b><small>Cari cara belajar yang pas</small></a></nav>
+    <button class="fab" id="fab" type="button" aria-label="Tulis tugas baru">＋</button>
+
+    <dialog id="edit-dialog" aria-labelledby="edit-title">
+      <form id="edit-form" method="dialog">
+        <h2 id="edit-title">Ubah tugas</h2>
+        <label class="field">Nama tugas<input name="title" maxlength="100" required></label>
+        <label class="field">Topik<input name="subject" maxlength="48" list="subject-options"></label>
+        <div class="grid-2">
+          <label class="field">Jenis belajar<select name="kind"><option value="Materi">Pelajari materi</option><option value="Latihan">Latihan</option><option value="Ulang">Ulang kaji</option><option value="Proyek">Proyek</option></select></label>
+          <label class="field">Prioritas<select name="priority"><option value="low">Santai</option><option value="normal">Biasa</option><option value="high">Penting</option></select></label>
+          <label class="field">Waktu (menit)<input name="minutes" type="number" min="1" max="600" required></label>
+          <label class="field">Target tanggal<input name="date" type="date"></label>
+        </div>
+        <label class="field">Langkah kecil <i>(satu per baris)</i><textarea name="steps" rows="4" maxlength="600"></textarea></label>
+        <div class="grid-2"><button class="btn" type="button" id="edit-cancel">Batal</button><button class="btn primary" type="submit">Simpan</button></div>
+      </form>
+    </dialog>
+    <div class="toast" id="toast" role="status" hidden><span></span><button type="button">Urungkan</button></div>
+  </main>
+  <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>belajar<span class="brand-accent">pas</span></span></a><p>Rencana yang baik memberi ruang untuk istirahat juga.</p></footer>
+    <script src="js/todo-belajar.js"></script>
+</body>
+</html>

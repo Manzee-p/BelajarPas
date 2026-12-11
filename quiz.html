@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f8f7f2">
+  <title>Kuis | BelajarPas</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/landing.css">
+  <script src="data/questions.js" defer></script><script src="js/shared.js" defer></script><script src="js/quiz.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html" aria-label="BelajarPas, ke beranda"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>belajar<span class="brand-accent">pas</span></span></a><a class="header-link" href="pilih-kuis.html">Pilih aktivitas <span aria-hidden="true">↗</span></a></header>
+  <main class="app-section">
+    <section class="quiz-card" aria-labelledby="question-title">
+      <a class="text-button back-home" href="pilih-kuis.html">← Semua kuis</a>
+      <div class="quiz-meta"><span id="question-count">PERTANYAAN 1 DARI 8</span><span class="quiz-topic">KENALI KEBIASAANMU</span></div>
+      <div class="progress-track" role="progressbar" aria-label="Progres kuis" aria-valuemin="1" aria-valuemax="8" aria-valuenow="1"><span id="progress-fill"></span></div>
+      <h1 id="question-title" tabindex="-1"></h1><p class="question-hint">Pilih satu jawaban yang paling menggambarkan dirimu.</p>
+      <div id="answer-list" class="answer-list"></div>
+      <div class="quiz-footer"><button class="text-button" id="previous-question" disabled>← Sebelumnya</button><span id="selection-status" class="selection-status" aria-live="polite">Pilih jawaban untuk lanjut</span><button class="button button-primary button-next" id="next-question" disabled>Lanjut <span aria-hidden="true">→</span></button></div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>belajar<span class="brand-accent">pas</span></span></a><p>Delapan pertanyaan singkat.</p></footer>
+</body>
+</html>
